@@ -1,0 +1,4 @@
+vessel,length_ft,grid,detected,offset_m,length_m,height_m,isolation_rank,of
+Thomas Wilson (1892),308.0,BlueTopo 4 m,True,12,72.0,5.9,1,4397
+Josephine (1864),42.0,BlueTopo 4 m,False,159,,,,4397
+Pretoria (1900),338.4,BlueTopo 4 m,True,37,98.0,2.6,,4397
