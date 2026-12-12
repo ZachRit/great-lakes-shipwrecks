@@ -1,0 +1,28 @@
+id,name,body_of_water,vessel_type,length_ft,hull_material,nominal_lat,nominal_lon
+23,Alma (1887),Lake Michigan,scow-schooner,57.4,wood,43.907666666666664,-87.62586666666667
+73,Bohemian (1856),Lake Michigan,schooner,137.0,wood,43.38023333333334,-87.86793333333334
+86,Cape Horn (1857),Lake Michigan,schooner,121.4,wood,43.00026666666667,-87.88568333333333
+195,F.L. Danforth (1867),Lake Superior,tug,58.3,wood,46.74545,-92.08828333333334
+236,George Hanson (1847),Lake Michigan,schooner,53.0,wood,42.60198333333334,-87.7996
+286,Hustler (1893),Green Bay,gas schooner,44.0,wood,45.02813333333334,-87.48916666666666
+294,Ira H. Owen (1887),Lake Superior,steam screw,262.0,steel,46.98231666666667,-90.22153333333333
+323,John Irwin (1845),Lake Michigan,brig,104.6,wood,44.144133333333336,-87.56015
+337,Kate E. Howard (1867),Lake Michigan,schooner,97.3,wood,43.0713,-87.85443333333333
+347,L.B. Nichols (1854),Lake Michigan,schooner,73.0,wood,43.78111666666667,-87.70531666666666
+364,Lem Ellsworth (1874),Lake Michigan,schooner,138.6,wood,42.61233333333333,-87.72175
+386,Lucerne (1873),Lake Superior,schooner,194.9,,46.72315,-90.76725
+399,M.J. Cummings (1874),Lake Michigan,schooner,137.9,wood,43.022083333333335,-87.87688333333334
+410,Manistee (1867),Lake Superior,steam screw,184.0,wood,46.83245,-90.37651666666666
+468,Northwest (1862),Lake Michigan,barkentine,167.65,wood,42.56293333333333,-87.5778
+508,Polynesia (1885),Lake Michigan,schooner,204.0,wood,43.75,-87.28745
+511,Pride (1866),Green Bay,schooner,71.0,wood,44.8318,-87.3866
+513,Progress (1880),Lake Michigan,barge,248.0,wood,42.996916666666664,-87.79626666666667
+517,R.G. Peters (1880),Lake Michigan,steam screw,175.4,wood,43.12991666666667,-87.15681666666667
+526,Reciprocity (1855),Lake Michigan,schooner,124.11,wood,44.6854,-87.3647
+530,Reliable (1880),Lake Michigan,steam screw,91.1,wood,43.003433333333334,-87.85303333333333
+543,Rudolph Wetzel (1870),Lake Michigan,steam screw,56.4,wood,42.85333333333333,-87.765
+555,Sea Bird (1857),Lake Michigan,scow-schooner,99.5,wood,43.2843,-87.6839
+562,Selah Chamberlain (1873),Lake Michigan,steam screw,212.0,wood,43.769933333333334,-87.65668333333333
+570,Silver Lake (1889),Lake Michigan,scow-schooner,98.5,wood,43.80555,-87.57851666666667
+731,A.B.C.F.M. (American Baptist Council Foreign Mission) (1854),Lake Michigan,schooner,109.9,wood,,
+741,Dreadnaught (1858),Lake Michigan,schooner,55.6,wood,,
